@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Development Programs Kenya | Programs</title>
+    <meta name="description" content="Discover our community development programs in Kenya, focusing on sustainable growth and humanitarian aid.">
+    <meta name="keywords" content="community development programs Kenya, faith-based charity Kenya">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://letloveleadfoundation.org/programs.html">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta property="og:title" content="Community Development Programs Kenya">
+    <meta property="og:description" content="Discover our community development programs in Kenya, focusing on sustainable growth and humanitarian aid.">
+    <meta property="og:image" content="https://source.unsplash.com/featured/?charity,kenya">
+    <meta property="og:url" content="https://letloveleadfoundation.org/programs.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Community Development Programs Kenya">
+    <meta name="twitter:description" content="Discover our community development programs in Kenya, focusing on sustainable growth and humanitarian aid.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* (full original stylesheet preserved) */
+        :root {
+            --primary-cyan: #00B4D8;
+            --primary-deep: #0077B6;
+            --accent-lime: #A4D65E;
+            --accent-teal: #00A896;
+            --neutral-cream: #F8FFFE;
+            --neutral-light: #E8F4F8;
+            --text-dark: #1A3A52;
+            --text-medium: #4A6572;
+            --white: #FFFFFF;
+            --shadow-soft: rgba(0, 180, 216, 0.08);
+            --shadow-medium: rgba(0, 119, 182, 0.15);
+            --font-display: 'Poppins', sans-serif;
+            --font-body: 'Poppins', sans-serif;
+            --section-padding: 4rem 2rem;
+            --container-max: 1200px;
+            --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; scroll-padding-top: 100px; }
+        body { font-family: var(--font-body); color: var(--text-dark); background: var(--neutral-cream); line-height: 1.7; overflow-x: hidden; }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; transition: var(--transition-smooth); }
+        section { padding: var(--section-padding); }
+
+        header { position: sticky; top: 0; z-index: 1000; background: var(--white); box-shadow: 0 4px 20px var(--shadow-soft); animation: slideDown 0.6s ease-out; }
+        @keyframes slideDown { from { transform: translateY(-100%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem 3rem; max-width: var(--container-max); margin: 0 auto; position: relative; }
+        .logo img { height: 60px; width: auto; transition: var(--transition-smooth); filter: drop-shadow(0 2px 8px var(--shadow-soft)); }
+        .logo img:hover { transform: scale(1.05) rotate(-2deg); }
+        .nav-menu { display: flex; list-style: none; gap: 2rem; align-items: center; }
+        .nav-menu li a { font-weight: 500; color: var(--text-medium); position: relative; padding: 0.5rem 0; font-size: 0.95rem; letter-spacing: 0.3px; }
+        .nav-menu li a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: linear-gradient(90deg, var(--primary-cyan), var(--accent-lime)); transition: width 0.3s ease; }
+        .nav-menu li a:hover, .nav-menu li a.active { color: var(--primary-deep); }
+        .nav-menu li a:hover::after, .nav-menu li a.active::after { width: 100%; }
+        .nav-menu li a.active { font-weight: 600; }
+        .donate-btn { background: linear-gradient(135deg, var(--accent-lime), var(--primary-deep)); color: var(--white); padding: 0.75rem 1.8rem; border: none; border-radius: 50px; font-weight: 600; font-size: 0.95rem; cursor: pointer; transition: var(--transition-smooth); box-shadow: 0 4px 15px rgba(200, 106, 58, 0.3); letter-spacing: 0.5px; }
+        .donate-btn:hover { transform: translateY(-3px); box-shadow: 0 6px 25px rgba(200, 106, 58, 0.5); }
+        .donate-btn a { color: var(--white); display: block; }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 28px; height: 3px; background: var(--primary-deep); border-radius: 3px; transition: var(--transition-smooth); }
+        .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(8px, 8px); }
+        .hamburger.active span:nth-child(2) { opacity: 0; }
+        .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(8px, -8px); }
+
+        @keyframes float { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-30px) scale(1.05); } }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+
+        .page-header { background: linear-gradient(135deg, var(--primary-deep), var(--accent-lime)); color: var(--white); text-align: center; padding: 6rem 2rem 4rem; position: relative; overflow: hidden; }
+        .page-header::before { content: ''; position: absolute; top: -50%; right: -10%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(255,255,255,0.1), transparent); animation: float 8s ease-in-out infinite; }
+        .page-header-content h1 { font-size: 3rem; margin-bottom: 1rem; font-weight: 700; animation: fadeInUp 0.8s ease-out; }
+        .page-header .subtitle { font-size: 1.3rem; opacity: 0.95; max-width: 700px; margin: 0 auto; animation: fadeInUp 0.8s ease-out 0.2s both; }
+
+        .cta-btn { display: inline-block; background: linear-gradient(135deg, var(--primary-cyan), var(--accent-lime)); color: var(--white); padding: 1rem 2.5rem; border-radius: 50px; font-weight: 600; font-size: 1.1rem; transition: var(--transition-smooth); box-shadow: 0 6px 20px rgba(212, 165, 116, 0.4); letter-spacing: 0.5px; position: relative; overflow: hidden; }
+        .cta-btn::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent); transition: left 0.5s; }
+        .cta-btn:hover::before { left: 100%; }
+        .cta-btn:hover { transform: translateY(-4px) scale(1.02); box-shadow: 0 8px 30px rgba(212, 165, 116, 0.6); }
+        .cta-btn-secondary { background: var(--white); color: var(--primary-deep); }
+        .cta-btn-secondary:hover { background: var(--neutral-cream); color: var(--accent-lime); }
+        .cta-buttons { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+
+        .content-wrapper-single { max-width: 800px; margin: 0 auto; }
+
+        .programs-intro { padding: 5rem 2rem; background: var(--white); text-align: center; }
+        .programs-intro h2 { font-size: 2.5rem; color: var(--primary-deep); margin-bottom: 1.5rem; font-weight: 700; }
+        .programs-intro p { font-size: 1.15rem; color: var(--text-medium); line-height: 1.9; }
+
+        .programs-grid-section { padding: 4rem 2rem; background: var(--neutral-cream); max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem; }
+        .program-card { background: var(--white); border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px var(--shadow-soft); transition: var(--transition-smooth); display: flex; flex-direction: column; }
+        .program-card:hover { transform: translateY(-10px); box-shadow: 0 15px 50px var(--shadow-medium); }
+        .program-image { position: relative; height: 240px; overflow: hidden; }
+        .program-image img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition-smooth); }
+        .program-card:hover .program-image img { transform: scale(1.1); }
+        .program-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.4)); display: flex; align-items: flex-start; justify-content: flex-end; padding: 1rem; }
+        .program-badge { background: linear-gradient(135deg, var(--primary-cyan), var(--accent-lime)); color: var(--white); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.5px; }
+        .program-content { padding: 2rem; flex-grow: 1; display: flex; flex-direction: column; }
+
+        /* FA icon styling for program cards */
+        .program-icon { font-size: 2.8rem; margin-bottom: 1rem; color: var(--primary-cyan); }
+
+        .program-content h3 { font-size: 1.6rem; margin-bottom: 1.5rem; font-weight: 700; }
+        .program-section { margin-bottom: 1.5rem; }
+        .program-section h4 { font-size: 1.1rem; margin-bottom: 0.5rem; font-weight: 600; }
+        .program-section > p { font-size: 0.95rem; color: var(--text-medium); line-height: 1.7; }
+        .program-features { list-style: none; margin-top: 0.5rem; }
+        .program-features li { padding: 0.4rem 0 0.4rem 1.8rem; position: relative; color: var(--text-medium); font-size: 0.95rem; }
+        /* FA checkmark replaces CSS ::before */
+        .program-features li i { position: absolute; left: 0; top: 50%; transform: translateY(-50%); color: var(--accent-teal); font-size: 0.95rem; }
+        .program-link { color: var(--accent-lime); font-weight: 600; font-size: 1rem; transition: var(--transition-smooth); align-self: flex-start; margin-top: auto; padding-top: 1rem; }
+        .program-link:hover { color: var(--primary-deep); transform: translateX(5px); }
+
+        .programs-impact { padding: 5rem 2rem; color: var(--black); text-align: center; }
+        .programs-impact h2 { font-size: 2.5rem; margin-bottom: 3rem; font-weight: 700; color: var(--black); }
+        .impact-stats { max-width: var(--container-max); margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem; }
+        .stat-card { background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); padding: 2.5rem 2rem; border-radius: 15px; border: 1px solid rgba(255,255,255,0.2); transition: var(--transition-smooth); }
+        .stat-card:hover { background: rgba(57, 7, 238, 0.15); transform: scale(1.05); }
+        /* FA icon above stat number */
+        .stat-icon { font-size: 2rem; color: var(--primary-cyan); margin-bottom: 0.75rem; }
+        .stat-number { font-size: 3.5rem; font-weight: 700; color: var(--primary-cyan); margin-bottom: 0.5rem; text-shadow: 0 2px 10px rgba(0,0,0,0.2); }
+        .stat-card p { font-size: 1.1rem; color: var(--white); font-weight: 500; opacity: 0.95; }
+
+        .how-we-work { padding: 5rem 2rem; background: var(--white); }
+        .how-we-work h2 { font-size: 2.5rem; color: var(--primary-deep); margin-bottom: 1rem; font-weight: 700; text-align: center; }
+        .section-intro { font-size: 1.2rem; color: var(--text-medium); text-align: center; margin-bottom: 3rem; }
+        .work-process { max-width: var(--container-max); margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2.5rem; }
+        .process-step { text-align: center; padding: 2rem; background: var(--neutral-cream); border-radius: 15px; transition: var(--transition-smooth); position: relative; }
+        .process-step:hover { transform: translateY(-5px); box-shadow: 0 10px 30px var(--shadow-soft); }
+        .step-number { width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary-cyan), var(--accent-lime)); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 700; margin: 0 auto 1.5rem; box-shadow: 0 5px 20px rgba(212,165,116,0.4); }
+        .process-step h3 { font-size: 1.4rem; color: var(--primary-deep); margin-bottom: 1rem; font-weight: 600; }
+        .process-step p { color: var(--text-medium); line-height: 1.7; font-size: 1rem; }
+
+        .programs-cta { padding: 5rem 2rem; background: linear-gradient(135deg, var(--accent-teal), var(--primary-cyan)); text-align: center; color: var(--white); }
+        .programs-cta h2 { font-size: 2.5rem; margin-bottom: 1rem; font-weight: 700; }
+        .programs-cta p { font-size: 1.2rem; margin-bottom: 2.5rem; opacity: 0.95; }
+
+        footer { background: var(--text-dark); color: var(--neutral-cream); text-align: center; padding: 2rem; margin-top: 4rem; position: relative; }
+        footer::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--primary-cyan), var(--accent-lime), var(--accent-teal)); }
+        footer p { font-size: 0.95rem; opacity: 0.9; }
+        footer a { color: var(--primary-cyan); font-weight: 500; transition: var(--transition-smooth); }
+        footer a:hover { color: var(--accent-lime); text-decoration: underline; }
+
+        @media (max-width: 968px) {
+            .navbar { padding: 1rem 2rem; }
+            .nav-menu { position: fixed; left: -100%; top: 80px; flex-direction: column; background: var(--white); width: 100%; text-align: center; transition: left 0.3s ease; box-shadow: 0 10px 30px var(--shadow-medium); padding: 2rem 0; gap: 0; }
+            .nav-menu.active { left: 0; }
+            .nav-menu li { padding: 1rem 0; width: 100%; }
+            .hamburger { display: flex; }
+            .page-header-content h1 { font-size: 2.2rem; }
+            .page-header .subtitle { font-size: 1.1rem; }
+            .programs-grid-section { grid-template-columns: 1fr; gap: 2rem; }
+            .program-image { height: 200px; }
+            .impact-stats { grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+            .work-process { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; }
+            .programs-intro h2, .programs-impact h2, .how-we-work h2, .programs-cta h2 { font-size: 2rem; }
+        }
+
+        @media (max-width: 576px) {
+            :root { --section-padding: 2.5rem 1.5rem; }
+            .navbar { padding: 0.8rem 1.5rem; }
+            .logo img { height: 50px; }
+            .donate-btn { padding: 0.6rem 1.2rem; font-size: 0.85rem; }
+            .page-header { padding: 4rem 1.5rem 3rem; }
+            .page-header-content h1 { font-size: 1.8rem; }
+            .page-header .subtitle { font-size: 1rem; }
+            .programs-intro, .programs-grid-section, .programs-impact, .how-we-work, .programs-cta { padding: 3rem 1.5rem; }
+            .programs-grid-section { grid-template-columns: 1fr; gap: 1.5rem; }
+            .program-image { height: 180px; }
+            .program-content { padding: 1.5rem; }
+            .impact-stats { grid-template-columns: 1fr; gap: 1.5rem; }
+            .stat-number { font-size: 2.5rem; }
+            .work-process { grid-template-columns: 1fr; gap: 1.5rem; }
+            .process-step { padding: 1.5rem; }
+        }
+
+        a:focus, button:focus { outline: 3px solid var(--primary-cyan); outline-offset: 3px; }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
+   
+        .page-header {
+            position: relative;
+            height: 100vh; /* Full screen hero */
+            background: url("https://i.pinimg.com/1200x/99/3e/c2/993ec269dd60f7a080010e424381f2fe.jpg") no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+   </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="letlove lead logo.png" alt="LET LOVE LEAD FOUNDATION Logo" loading="lazy"></a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html" class="active">Programs</a></li>
+                <li><a href="get-involved.html">Get Involved</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="impact.html">Impact</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="governance.html">Governance</a></li>
+            </ul>
+            <button class="donate-btn"><a href="donate.html">Donate Now</a></button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+       <!-- Page Header -->
+        <section class="page-header">
+            <div class="page-header-content">
+                <img src="download (2).pngd" alt="">
+                <h1>About Our Christian Nonprofit Organization in Kenya</h1>
+                <p class="subtitle">Building communities through faith, compassion, and sustainable development</p>
+            </div>
+        </section>
+
+        <!-- Programs Introduction -->
+        <section class="programs-intro">
+            <div class="content-wrapper-single">
+                <h2>Our Program Areas</h2>
+                <p>At Let Love Lead Foundation, we work across multiple sectors to address the holistic needs of vulnerable communities. Our programs are designed to create lasting change through compassion, partnership, and sustainable development.</p>
+            </div>
+        </section>
+
+        <!-- Program Areas Grid -->
+        <section class="programs-grid-section">
+
+            <!-- Program 1: Humanitarian Relief -->
+            <div class="program-card">
+                <div class="program-image">
+                    <img src="https://i.pinimg.com/1200x/4b/3c/08/4b3c08d66587b2682caeebdc9bb036d1.jpg" alt="Humanitarian Relief Program" loading="lazy">
+                    <div class="program-overlay">
+                        <span class="program-badge">Core Program</span>
+                    </div>
+                </div>
+                <div class="program-content">
+                    <div class="program-icon">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Humanitarian Relief</h3>
+                    <div class="program-section">
+                        <h4>The Problem</h4>
+                        <p>Many vulnerable communities face food insecurity, lack basic necessities, and are unprepared for emergencies, leading to increased suffering during crises.</p>
+                    </div>
+                    <div class="program-section">
+                        <h4>Our Response</h4>
+                        <ul class="program-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Food distribution</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Emergency response</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Essential supplies support</li>
+                        </ul>
+                    </div>
+                    <div class="program-section">
+                        <h4>The Impact</h4>
+                        <p>Immediate relief to families in crisis, reduced hunger, and strengthened community resilience during emergencies.</p>
+                    </div>
+                    <a href="contact.html" class="program-link">Learn More →</a>
+                </div>
+            </div>
+
+            <!-- Program 2: Elderly Care & Support -->
+            <div class="program-card">
+                <div class="program-image">
+                    <img src="https://i.pinimg.com/1200x/35/ef/fa/35effa8afa6b54110bfa1ac44e522c4d.jpg" alt="Elderly Care Program" loading="lazy">
+                    <div class="program-overlay">
+                        <span class="program-badge">Dignity</span>
+                    </div>
+                </div>
+                <div class="program-content">
+                    <div class="program-icon">
+                        <i class="fa-solid fa-person-cane"></i>
+                    </div>
+                    <h3>Elderly Care &amp; Support</h3>
+                    <div class="program-section">
+                        <h4>The Problem</h4>
+                        <p>Many elderly individuals lack family support, struggle with health issues, and face isolation, malnutrition, and difficulty accessing basic services.</p>
+                    </div>
+                    <div class="program-section">
+                        <h4>Our Response</h4>
+                        <ul class="program-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Nutritional assistance</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Social support</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Health outreach initiatives</li>
+                        </ul>
+                    </div>
+                    <div class="program-section">
+                        <h4>The Impact</h4>
+                        <p>Improved health and wellbeing for seniors, reduced isolation, and restored dignity through compassionate care.</p>
+                    </div>
+                    <a href="contact.html" class="program-link">Learn More →</a>
+                </div>
+            </div>
+
+            <!-- Program 3: Education & Youth Empowerment -->
+            <div class="program-card">
+                <div class="program-image">
+                    <img src="https://i.pinimg.com/1200x/2d/53/1e/2d531ee05aa500b2066980e10621eaef.jpg" alt="Education & Youth Empowerment" loading="lazy">
+                    <div class="program-overlay">
+                        <span class="program-badge">Empowerment</span>
+                    </div>
+                </div>
+                <div class="program-content">
+                    <div class="program-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education &amp; Youth Empowerment</h3>
+                    <div class="program-section">
+                        <h4>The Problem</h4>
+                        <p>Limited access to quality education, lack of mentorship, and insufficient vocational training leave youth unprepared for employment and self-sufficiency.</p>
+                    </div>
+                    <div class="program-section">
+                        <h4>Our Response</h4>
+                        <ul class="program-features">
+                            <li><i class="fa-solid fa-circle-check"></i> School support</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Mentorship</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Vocational training</li>
+                        </ul>
+                    </div>
+                    <div class="program-section">
+                        <h4>The Impact</h4>
+                        <p>Increased school enrollment and completion, enhanced life skills, and improved employment opportunities for youth.</p>
+                    </div>
+                    <a href="contact.html" class="program-link">Learn More →</a>
+                </div>
+            </div>
+
+            <!-- Program 4: Livelihood & Community Development -->
+            <div class="program-card">
+                <div class="program-image">
+                    <img src="https://i.pinimg.com/1200x/35/58/44/3558445eba2561db6f2b7ffebb94df67.jpg" alt="Livelihood & Community Development" loading="lazy">
+                    <div class="program-overlay">
+                        <span class="program-badge">Sustainability</span>
+                    </div>
+                </div>
+                <div class="program-content">
+                    <div class="program-icon">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3>Livelihood &amp; Community Development</h3>
+                    <div class="program-section">
+                        <h4>The Problem</h4>
+                        <p>High unemployment, lack of economic opportunities, and limited skills prevent communities from achieving financial independence and sustainable development.</p>
+                    </div>
+                    <div class="program-section">
+                        <h4>Our Response</h4>
+                        <ul class="program-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Income-generating activities</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Skills training</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Community resilience projects</li>
+                        </ul>
+                    </div>
+                    <div class="program-section">
+                        <h4>The Impact</h4>
+                        <p>Increased household incomes, enhanced entrepreneurship skills, and stronger, more resilient communities.</p>
+                    </div>
+                    <a href="contact.html" class="program-link">Learn More →</a>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Program Impact Stats -->
+        <section class="programs-impact">
+            <h2>Our Program Impact</h2>
+            <div class="impact-stats">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <div class="stat-number" data-target="5000">0</div>
+                    <p>Lives Impacted</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-people-roof"></i></div>
+                    <div class="stat-number" data-target="12">0</div>
+                    <p>Communities Served</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <div class="stat-number" data-target="25">0</div>
+                    <p>Active Programs</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-hands-holding-circle"></i></div>
+                    <div class="stat-number" data-target="100">0</div>
+                    <p>Volunteers</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How We Work -->
+        <section class="how-we-work">
+            <div class="content-wrapper-single">
+                <h2>How We Work</h2>
+                <p class="section-intro">Our approach to community development is holistic, collaborative, and faith-driven.</p>
+                <div class="work-process">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <h3>Assess Needs</h3>
+                        <p>We listen to communities to understand their unique challenges and priorities.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <h3>Design Solutions</h3>
+                        <p>We develop tailored programs that address root causes and build on local strengths.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <h3>Implement Together</h3>
+                        <p>We work alongside community members, ensuring ownership and participation.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <h3>Measure Impact</h3>
+                        <p>We track progress and adapt programs to maximize effectiveness and sustainability.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="programs-cta">
+            <h2>Get Involved in Our Programs</h2>
+            <p>Join us in transforming communities through compassionate action</p>
+            <div class="cta-buttons">
+                <a href="donate.html" class="cta-btn">Support Our Programs</a>
+                <a href="get-involved.html" class="cta-btn cta-btn-secondary">Volunteer With Us</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 LET LOVE LEAD FOUNDATION. All rights reserved. | <a href="contact.html">Contact Christian Foundation Kenya</a></p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        if (hamburger && navMenu) {
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                const isOpen = navMenu.classList.contains('active');
+                hamburger.setAttribute('aria-expanded', isOpen);
+                navMenu.setAttribute('aria-hidden', !isOpen);
+            });
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', false);
+                    navMenu.setAttribute('aria-hidden', true);
+                });
+            });
+            document.addEventListener('click', (e) => {
+                if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', false);
+                    navMenu.setAttribute('aria-hidden', true);
+                }
+            });
+        }
+
+        function animateCounter(el) {
+            const target = parseInt(el.getAttribute('data-target'), 10);
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) { el.textContent = target; clearInterval(timer); }
+                else { el.textContent = Math.floor(current); }
+            }, 16);
+        }
+
+        const statNumbers = document.querySelectorAll('.stat-number[data-target]');
+        if (statNumbers.length) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) { animateCounter(entry.target); observer.unobserve(entry.target); }
+                });
+            }, { threshold: 0.5 });
+            statNumbers.forEach(el => observer.observe(el));
+        }
+    </script>
+</body>
+</html>

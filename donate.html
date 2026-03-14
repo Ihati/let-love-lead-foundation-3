@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate | Support Faith-Based Charity Kenya</title>
+    <meta name="description" content="Support LET LOVE LEAD FOUNDATION's humanitarian work in Kenya. Make a one-time gift, monthly donation, or sponsor a program.">
+    <meta name="keywords" content="donate Kenya, Christian charity donation, support NGO Kenya">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://letloveleadfoundation.org/donate.html">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta property="og:title" content="Donate | Support Faith-Based Charity Kenya">
+    <meta property="og:description" content="Support LET LOVE LEAD FOUNDATION's humanitarian work in Kenya through your generous donation.">
+    <meta property="og:image" content="https://source.unsplash.com/featured/?charity,kenya">
+    <meta property="og:url" content="https://letloveleadfoundation.org/donate.html">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Donate | Support Faith-Based Charity Kenya">
+    <meta name="twitter:description" content="Support LET LOVE LEAD FOUNDATION's humanitarian work in Kenya through your generous donation.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* (full original stylesheet — unchanged) */
+        :root {
+            --primary-cyan: #00B4D8; --primary-deep: #0077B6; --accent-lime: #A4D65E;
+            --accent-teal: #00A896; --neutral-cream: #F8FFFE; --neutral-light: #E8F4F8;
+            --text-dark: #1A3A52; --text-medium: #4A6572; --white: #FFFFFF;
+            --shadow-soft: rgba(0,180,216,0.08); --shadow-medium: rgba(0,119,182,0.15);
+            --font-body: 'Poppins', sans-serif; --section-padding: 4rem 2rem;
+            --container-max: 1200px;
+            --transition-smooth: all 0.4s cubic-bezier(0.4,0,0.2,1);
+        }
+        *{margin:0;padding:0;box-sizing:border-box;}
+        html{scroll-behavior:smooth;font-size:16px;scroll-padding-top:100px;}
+        body{font-family:var(--font-body);color:var(--text-dark);background:var(--neutral-cream);line-height:1.7;overflow-x:hidden;}
+        img{max-width:100%;height:auto;display:block;}
+        a{text-decoration:none;color:inherit;transition:var(--transition-smooth);}
+        section{padding:var(--section-padding);}
+
+        header{position:sticky;top:0;z-index:1000;background:var(--white);box-shadow:0 4px 20px var(--shadow-soft);animation:slideDown .6s ease-out;}
+        @keyframes slideDown{from{transform:translateY(-100%);opacity:0;}to{transform:translateY(0);opacity:1;}}
+        .navbar{display:flex;justify-content:space-between;align-items:center;padding:1rem 3rem;max-width:var(--container-max);margin:0 auto;position:relative;}
+        .logo img{height:60px;width:auto;transition:var(--transition-smooth);filter:drop-shadow(0 2px 8px var(--shadow-soft));}
+        .logo img:hover{transform:scale(1.05) rotate(-2deg);}
+        .nav-menu{display:flex;list-style:none;gap:2rem;align-items:center;}
+        .nav-menu li a{font-weight:500;color:var(--text-medium);position:relative;padding:.5rem 0;font-size:.95rem;letter-spacing:.3px;}
+        .nav-menu li a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:linear-gradient(90deg,var(--primary-cyan),var(--accent-lime));transition:width .3s ease;}
+        .nav-menu li a:hover,.nav-menu li a.active{color:var(--primary-deep);}
+        .nav-menu li a:hover::after,.nav-menu li a.active::after{width:100%;}
+        .nav-menu li a.active{font-weight:600;}
+        .donate-btn{background:linear-gradient(135deg,var(--accent-lime),var(--primary-deep));color:var(--white);padding:.75rem 1.8rem;border:none;border-radius:50px;font-weight:600;font-size:.95rem;cursor:pointer;transition:var(--transition-smooth);box-shadow:0 4px 15px rgba(200,106,58,.3);letter-spacing:.5px;}
+        .donate-btn:hover{transform:translateY(-3px);box-shadow:0 6px 25px rgba(200,106,58,.5);}
+        .donate-btn a{color:var(--white);display:block;}
+        .hamburger{display:none;flex-direction:column;cursor:pointer;gap:5px;}
+        .hamburger span{width:28px;height:3px;background:var(--primary-deep);border-radius:3px;transition:var(--transition-smooth);}
+        .hamburger.active span:nth-child(1){transform:rotate(45deg) translate(8px,8px);}
+        .hamburger.active span:nth-child(2){opacity:0;}
+        .hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(8px,-8px);}
+
+        @keyframes float{0%,100%{transform:translateY(0) scale(1);}50%{transform:translateY(-30px) scale(1.05);}}
+        @keyframes fadeInUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+
+        .page-header{background:linear-gradient(135deg,var(--primary-deep),var(--accent-lime));color:var(--white);text-align:center;padding:6rem 2rem 4rem;position:relative;overflow:hidden;}
+        .page-header::before{content:'';position:absolute;top:-50%;right:-10%;width:500px;height:500px;background:radial-gradient(circle,rgba(255,255,255,.1),transparent);animation:float 8s ease-in-out infinite;}
+        .page-header-content h1{font-size:3rem;margin-bottom:1rem;font-weight:700;animation:fadeInUp .8s ease-out;}
+        .page-header .subtitle{font-size:1.3rem;opacity:.95;max-width:700px;margin:0 auto;animation:fadeInUp .8s ease-out .2s both;}
+
+        .content-wrapper-single{max-width:800px;margin:0 auto;}
+        .cta-btn{display:inline-block;background:linear-gradient(135deg,var(--primary-cyan),var(--accent-lime));color:var(--white);padding:1rem 2.5rem;border-radius:50px;font-weight:600;font-size:1.1rem;transition:var(--transition-smooth);box-shadow:0 6px 20px rgba(212,165,116,.4);letter-spacing:.5px;position:relative;overflow:hidden;}
+        .cta-btn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);transition:left .5s;}
+        .cta-btn:hover::before{left:100%;}
+        .cta-btn:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 8px 30px rgba(212,165,116,.6);}
+        .cta-btn-secondary{background:var(--white);color:var(--primary-deep);}
+        .cta-btn-secondary:hover{background:var(--neutral-cream);color:var(--accent-lime);}
+        .cta-buttons{display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap;}
+
+        /* Why Give */
+        .why-give-section{padding:5rem 2rem;background:var(--white);}
+        .why-give-section h2{font-size:2.5rem;color:var(--primary-deep);margin-bottom:1.5rem;font-weight:700;text-align:center;}
+        .section-intro{font-size:1.15rem;color:var(--text-medium);line-height:1.9;text-align:center;margin-bottom:3rem;}
+        .impact-breakdown{max-width:var(--container-max);margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;}
+        .impact-item{background:var(--neutral-cream);padding:2rem;border-radius:15px;text-align:center;transition:var(--transition-smooth);border-top:4px solid var(--primary-cyan);}
+        .impact-item:hover{transform:translateY(-5px);box-shadow:0 10px 30px var(--shadow-soft);}
+        .impact-amount{font-size:2rem;font-weight:700;color:var(--accent-lime);margin-bottom:1rem;}
+        .impact-item p{color:var(--text-medium);line-height:1.7;font-size:.95rem;}
+
+        /* Donation Usage */
+        .donation-usage-section{padding:5rem 2rem;background:var(--neutral-cream);}
+        .donation-usage-section h2{font-size:2.5rem;color:var(--primary-deep);margin-bottom:1.5rem;font-weight:700;text-align:center;}
+        .usage-chart{max-width:900px;margin:0 auto 3rem;}
+        .usage-item{margin-bottom:2rem;}
+        .usage-bar{height:40px;background:var(--neutral-light);border-radius:20px;overflow:hidden;margin-bottom:1rem;}
+        .usage-fill{height:100%;background:linear-gradient(135deg,var(--primary-cyan),var(--accent-lime));display:flex;align-items:center;padding-left:1rem;transition:width 1s ease-out;}
+        .usage-details h3{font-size:1.3rem;color:var(--primary-deep);margin-bottom:.5rem;font-weight:600;}
+        .usage-details p{color:var(--text-medium);line-height:1.7;font-size:.95rem;}
+        .transparency-note{max-width:800px;margin:0 auto;padding:2rem;background:var(--white);border-radius:15px;border-left:4px solid var(--accent-teal);box-shadow:0 5px 20px var(--shadow-soft);}
+        .transparency-note p{color:var(--text-medium);line-height:1.8;font-size:1rem;margin:0;}
+
+        /* Donation Options */
+        .donation-options-section{padding:5rem 2rem;background:var(--white);text-align:center;}
+        .donation-options-section h2{font-size:2.5rem;color:var(--primary-deep);margin-bottom:3rem;font-weight:700;}
+        .donation-cards{max-width:var(--container-max);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;}
+        .donation-card{background:var(--neutral-cream);padding:2.5rem;border-radius:20px;box-shadow:0 10px 30px var(--shadow-soft);transition:var(--transition-smooth);position:relative;}
+        .donation-card.featured{background:linear-gradient(135deg,var(--primary-cyan),var(--accent-lime));color:var(--white);transform:scale(1.05);}
+        .donation-card:hover{transform:translateY(-10px);box-shadow:0 15px 50px var(--shadow-medium);}
+        .donation-card.featured:hover{transform:translateY(-10px) scale(1.05);}
+        .featured-badge{position:absolute;top:-15px;right:20px;background:var(--accent-teal);color:var(--white);padding:.5rem 1rem;border-radius:20px;font-size:.8rem;font-weight:600;box-shadow:0 4px 15px rgba(0,0,0,.2);}
+        /* FA icon for donation cards */
+        .donation-icon{font-size:3rem;margin-bottom:1.5rem;color:var(--primary-cyan);}
+        .donation-card.featured .donation-icon{color:var(--white);}
+        .donation-card h3{font-size:1.6rem;color:var(--primary-deep);margin-bottom:1rem;font-weight:700;}
+        .donation-card.featured h3{color:var(--white);}
+        .donation-card p{font-size:1rem;color:var(--text-medium);line-height:1.7;margin-bottom:2rem;}
+        .donation-card.featured p{color:var(--white);opacity:.95;}
+        .donation-card-btn{display:inline-block;background:linear-gradient(135deg,var(--primary-cyan),var(--accent-lime));color:var(--white);padding:.9rem 2rem;border-radius:50px;font-weight:600;font-size:1rem;transition:var(--transition-smooth);box-shadow:0 4px 15px rgba(212,165,116,.4);}
+        .donation-card.featured .donation-card-btn{background:var(--white);color:var(--primary-deep);}
+        .donation-card-btn:hover{transform:translateY(-3px);box-shadow:0 6px 25px rgba(212,165,116,.6);}
+
+        /* Donation Form */
+        .donation-form-section{padding:5rem 2rem;background:var(--neutral-cream);}
+        .form-container{max-width:800px;margin:0 auto;background:var(--white);padding:3rem;border-radius:20px;box-shadow:0 10px 40px var(--shadow-soft);}
+        .form-container h2{font-size:2.2rem;color:var(--primary-deep);margin-bottom:1rem;font-weight:700;text-align:center;}
+        .form-intro{text-align:center;color:var(--text-medium);margin-bottom:2.5rem;font-size:1.05rem;line-height:1.7;}
+        .donation-form{display:flex;flex-direction:column;gap:1.5rem;}
+        .radio-group{display:flex;gap:1.5rem;flex-wrap:wrap;}
+        .radio-label{display:flex;align-items:center;gap:.5rem;cursor:pointer;font-weight:500;color:var(--text-dark);}
+        .radio-label input[type="radio"]{width:18px;height:18px;cursor:pointer;}
+        .amount-buttons{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:1rem;margin-bottom:1rem;}
+        .amount-btn{padding:.8rem 1rem;border:2px solid var(--neutral-light);background:var(--white);border-radius:10px;font-weight:600;color:var(--text-dark);cursor:pointer;transition:var(--transition-smooth);font-size:1rem;}
+        .amount-btn:hover{border-color:var(--primary-cyan);background:var(--neutral-cream);}
+        .amount-btn.active{border-color:var(--accent-lime);background:linear-gradient(135deg,var(--primary-cyan),var(--accent-lime));color:var(--white);}
+        .amount-input{width:100%;padding:1rem 1.2rem;border:2px solid var(--neutral-light);border-radius:10px;font-size:1.2rem;font-weight:600;color:var(--text-dark);}
+        .form-section-title{font-size:1.4rem;color:var(--primary-deep);margin-top:1rem;margin-bottom:.5rem;font-weight:700;}
+        .form-group{display:flex;flex-direction:column;}
+        .form-group label{font-weight:600;color:var(--text-dark);margin-bottom:.5rem;font-size:.95rem;}
+        .form-group input,.form-group select,.form-group textarea{padding:.9rem 1.2rem;border:2px solid var(--neutral-light);border-radius:10px;font-family:var(--font-body);font-size:1rem;color:var(--text-dark);transition:var(--transition-smooth);background:var(--white);}
+        .form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--primary-cyan);box-shadow:0 0 0 3px rgba(212,165,116,.1);}
+        .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;}
+        .checkbox-label{display:flex;align-items:center;gap:.5rem;font-weight:500;color:var(--text-medium);cursor:pointer;}
+        .checkbox-label input[type="checkbox"]{width:18px;height:18px;cursor:pointer;}
+        .form-submit-btn{background:linear-gradient(135deg,var(--primary-cyan),var(--accent-lime));color:var(--white);padding:1.1rem 2.5rem;border:none;border-radius:50px;font-weight:600;font-size:1.1rem;cursor:pointer;transition:var(--transition-smooth);box-shadow:0 6px 20px rgba(212,165,116,.4);margin-top:1rem;}
+        .form-submit-btn:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(212,165,116,.6);}
+
+        /* Payment Methods */
+        .payment-methods{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.5rem;}
+        .payment-method-card{cursor:pointer;}
+        .payment-method-card input[type="radio"]{display:none;}
+        .payment-content{display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:1.5rem 1rem;border:2px solid var(--neutral-light);border-radius:15px;background:var(--white);transition:var(--transition-smooth);}
+        .payment-method-card input[type="radio"]:checked + .payment-content{border-color:var(--accent-lime);background:linear-gradient(135deg,rgba(212,165,116,.1),rgba(200,106,58,.1));}
+        /* FA icon for payment method */
+        .payment-icon{font-size:2rem;color:var(--primary-deep);}
+        .payment-name{font-weight:600;color:var(--text-dark);font-size:.95rem;}
+        .payment-details{margin-top:1rem;padding:1.5rem;background:var(--neutral-cream);border-radius:10px;}
+        .payment-note{color:var(--text-medium);font-size:.9rem;font-style:italic;margin-top:.5rem;}
+        .bank-info h4{color:var(--primary-deep);margin-bottom:1rem;font-weight:600;}
+        .bank-info p{color:var(--text-medium);line-height:1.8;margin-bottom:.5rem;}
+        .security-note{text-align:center;color:var(--accent-teal);font-size:.9rem;margin-top:1rem;font-weight:500;}
+
+        /* Other Ways */
+        .other-ways-section{padding:5rem 2rem;background:var(--white);}
+        .other-ways-section h2{font-size:2.5rem;color:var(--primary-deep);margin-bottom:3rem;font-weight:700;text-align:center;}
+        .other-ways-grid{max-width:var(--container-max);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;}
+        .other-way-card{background:var(--neutral-cream);padding:2rem;border-radius:15px;text-align:center;transition:var(--transition-smooth);}
+        .other-way-card:hover{transform:translateY(-5px);box-shadow:0 10px 30px var(--shadow-soft);}
+        /* FA icon for "other ways" */
+        .way-icon{font-size:2.8rem;margin-bottom:1rem;color:var(--primary-cyan);}
+        .other-way-card h3{font-size:1.4rem;color:var(--primary-deep);margin-bottom:1rem;font-weight:700;}
+        .other-way-card p{color:var(--text-medium);line-height:1.7;font-size:.95rem;margin-bottom:1.5rem;}
+        .way-link{color:var(--accent-lime);font-weight:600;font-size:1rem;transition:var(--transition-smooth);}
+        .way-link:hover{color:var(--primary-deep);}
+
+        /* Donate CTA */
+        .donate-cta{padding:5rem 2rem;text-align:center;color:var(--black);}
+        .donate-cta h2{font-size:2.5rem;margin-bottom:1rem;font-weight:700;}
+        .donate-cta p{font-size:1.2rem;margin-bottom:2.5rem;opacity:.95;}
+
+        /* Footer */
+        footer{background:var(--text-dark);color:var(--neutral-cream);text-align:center;padding:2rem;margin-top:4rem;position:relative;}
+        footer::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--primary-cyan),var(--accent-lime),var(--accent-teal));}
+        footer p{font-size:.95rem;opacity:.9;}
+        footer a{color:var(--primary-cyan);font-weight:500;}
+        footer a:hover{color:var(--accent-lime);text-decoration:underline;}
+
+        /* Responsive */
+        @media(max-width:968px){
+            .navbar{padding:1rem 2rem;}
+            .nav-menu{position:fixed;left:-100%;top:80px;flex-direction:column;background:var(--white);width:100%;text-align:center;transition:left .3s ease;box-shadow:0 10px 30px var(--shadow-medium);padding:2rem 0;gap:0;}
+            .nav-menu.active{left:0;}
+            .nav-menu li{padding:1rem 0;width:100%;}
+            .hamburger{display:flex;}
+            .page-header-content h1{font-size:2.2rem;}
+            .impact-breakdown{grid-template-columns:repeat(2,1fr);}
+            .donation-cards{grid-template-columns:1fr;gap:2rem;}
+            .donation-card.featured{transform:scale(1);}
+            .donation-card.featured:hover{transform:translateY(-10px) scale(1);}
+            .payment-methods{grid-template-columns:1fr;}
+            .other-ways-grid{grid-template-columns:1fr;}
+            .form-row{grid-template-columns:1fr;gap:1.5rem;}
+            .why-give-section h2,.donation-usage-section h2,.donation-options-section h2,.other-ways-section h2,.donate-cta h2{font-size:2rem;}
+        }
+        @media(max-width:576px){
+            :root{--section-padding:2.5rem 1.5rem;}
+            .navbar{padding:.8rem 1.5rem;}
+            .logo img{height:50px;}
+            .donate-btn{padding:.6rem 1.2rem;font-size:.85rem;}
+            .page-header{padding:4rem 1.5rem 3rem;}
+            .page-header-content h1{font-size:1.8rem;}
+            .page-header .subtitle{font-size:1rem;}
+            .why-give-section,.donation-usage-section,.donation-options-section,.donation-form-section,.other-ways-section,.donate-cta{padding:3rem 1.5rem;}
+            .impact-breakdown{grid-template-columns:1fr;}
+            .impact-amount{font-size:1.6rem;}
+            .donation-card{padding:2rem 1.5rem;}
+            .amount-buttons{grid-template-columns:repeat(2,1fr);}
+            .payment-methods{gap:.8rem;}
+            .payment-content{padding:1rem .8rem;}
+            .form-container{padding:2rem 1.5rem;}
+            .cta-buttons{flex-direction:column;align-items:center;}
+            .cta-btn{width:100%;max-width:300px;}
+        }
+        a:focus,button:focus{outline:3px solid var(--primary-cyan);outline-offset:3px;}
+        @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}}
+     .page-header {
+            position: relative;
+            height: 100vh; /* Full screen hero */
+            background: url("https://i.pinimg.com/1200x/3c/9d/08/3c9d08b1e39714e7d5d31b04ca0b17fd.jpg") no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+ }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="letlove lead logo.png" alt="LET LOVE LEAD FOUNDATION Logo" loading="lazy"></a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="get-involved.html">Get Involved</a></li>
+                <li><a href="donate.html" class="active">Donate</a></li>
+                <li><a href="impact.html">Impact</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="governance.html">Governance</a></li>
+            </ul>
+            <button class="donate-btn"><a href="donate.html">Donate Now</a></button>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="page-header-content">
+                <img src="download (2).pngd" alt="">
+                <h1>Support Our Mission</h1>
+                <p class="subtitle">Your generosity transforms lives and builds stronger communities across Kenya</p>
+            </div>
+        </section>
+
+        <!-- Why Give Section -->
+        <section class="why-give-section">
+            <div class="content-wrapper-single">
+                <h2>Why Give?</h2>
+                <p class="section-intro">Your donation makes a tangible difference in the lives of vulnerable communities. Every contribution supports our faith-based mission to demonstrate God's love through practical service and sustainable development.</p>
+                <div class="impact-breakdown">
+                    <div class="impact-item">
+                        
+                        <p>Provides food supplies for a family for one week</p>
+                    </div>
+                    <div class="impact-item">
+                        
+                        <p>Supports educational materials for  children</p>
+                    </div>
+                    <div class="impact-item">
+                    
+                        <p>Funds vocational training for  youth</p>
+                    </div>
+                    <div class="impact-item">
+                        
+                        <p>Provides medical care and support for elderly individuals</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Other Ways to Give -->
+        <section class="other-ways-section">
+            <div class="content-wrapper-single">
+                <h2>Other Ways to Give</h2>
+                <div class="other-ways-grid">
+                    <div class="other-way-card">
+                        <div class="way-icon"><i class="fa-solid fa-box-open"></i></div>
+                        <h3>In-Kind Donations</h3>
+                        <p>Donate goods, supplies, or services that support our programs and communities.</p>
+                        <a href="contact.html" class="way-link">Learn More →</a>
+                    </div>
+                    <div class="other-way-card">
+                        <div class="way-icon"><i class="fa-solid fa-building"></i></div>
+                        <h3>Corporate Giving</h3>
+                        <p>Partner with us through corporate social responsibility programs and matching gifts.</p>
+                        <a href="get-involved.html#partnership-form" class="way-link">Partner Now →</a>
+                    </div>
+                    <div class="other-way-card">
+                        <div class="way-icon"><i class="fa-solid fa-file-signature"></i></div>
+                        <h3>Legacy Giving</h3>
+                        <p>Leave a lasting impact through planned giving and bequests in your estate planning.</p>
+                        <a href="contact.html" class="way-link">Get Info →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="donate-cta">
+            <h2>Every Gift Makes a Difference</h2>
+            <p>Thank you for your generosity and commitment to transforming lives</p>
+            <div class="cta-buttons">
+                <a href="#donation-form" class="cta-btn">Donate Now</a>
+                <a href="impact.html" class="cta-btn cta-btn-secondary">See Our Impact</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 LET LOVE LEAD FOUNDATION. All rights reserved. | <a href="contact.html">Contact Christian Foundation Kenya</a></p>
+    </footer>
+
+     <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        if (hamburger && navMenu) {
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                const isOpen = navMenu.classList.contains('active');
+                hamburger.setAttribute('aria-expanded', isOpen);
+                navMenu.setAttribute('aria-hidden', !isOpen);
+            });
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', false);
+                    navMenu.setAttribute('aria-hidden', true);
+                });
+            });
+            document.addEventListener('click', (e) => {
+                if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', false);
+                    navMenu.setAttribute('aria-hidden', true);
+                }
+            });
+        }
+    </script>
+    
+</body>
+</html>

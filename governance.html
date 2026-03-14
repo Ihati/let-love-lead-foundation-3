@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Governance & Transparency | LET LOVE LEAD FOUNDATION</title>
+    <meta name="description" content="Learn about LET LOVE LEAD FOUNDATION's governance structure, board members, financial accountability, and organizational policies.">
+    <meta name="keywords" content="NGO governance Kenya, charity transparency, nonprofit accountability">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://letloveleadfoundation.org/governance.html">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Governance & Transparency | LET LOVE LEAD FOUNDATION">
+    <meta property="og:description" content="Committed to transparency and accountability in all our operations.">
+    <meta property="og:image" content="https://source.unsplash.com/featured/?charity,kenya">
+    <meta property="og:url" content="https://letloveleadfoundation.org/governance.html">
+    <meta property="og:type" content="website">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Governance & Transparency | LET LOVE LEAD FOUNDATION">
+    <meta name="twitter:description" content="Committed to transparency and accountability in all our operations.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+      /* =============================================
+   LET LOVE LEAD FOUNDATION - Complete Stylesheet
+   A warm, compassionate design for faith-based charity
+   ============================================= */
+
+/* =============================================
+   CSS Variables - Color Palette & Typography
+   ============================================= */
+:root {
+    /* Fresh color palette with cyan blue and lime green */
+    --primary-cyan: #00B4D8;
+    --primary-deep: #0077B6;
+    --accent-lime: #A4D65E;
+    --accent-teal: #00A896;
+    --neutral-cream: #F8FFFE;
+    --neutral-light: #E8F4F8;
+    --text-dark: #1A3A52;
+    --text-medium: #4A6572;
+    --white: #FFFFFF;
+    --shadow-soft: rgba(0, 180, 216, 0.08);
+    --shadow-medium: rgba(0, 119, 182, 0.15);
+    
+    /* Typography */
+    --font-display: 'Poppins', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+    
+    /* Spacing */
+    --section-padding: 4rem 2rem;
+    --container-max: 1200px;
+    
+    /* Transitions */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* =============================================
+   Reset & Base Styles
+   ============================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    background: var(--neutral-cream);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition-smooth);
+}
+
+/* =============================================
+   Header & Navigation
+   ============================================= */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--white);
+    box-shadow: 0 4px 20px var(--shadow-soft);
+    animation: slideDown 0.6s ease-out;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-100%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    position: relative;
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+    transition: var(--transition-smooth);
+    filter: drop-shadow(0 2px 8px var(--shadow-soft));
+}
+
+.logo img:hover {
+    transform: scale(1.05) rotate(-2deg);
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-menu li a {
+    font-weight: 500;
+    color: var(--text-medium);
+    position: relative;
+    padding: 0.5rem 0;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+}
+
+.nav-menu li a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--primary-cyan), var(--accent-lime));
+    transition: width 0.3s ease;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+    color: var(--primary-deep);
+}
+
+.nav-menu li a:hover::after,
+.nav-menu li a.active::after {
+    width: 100%;
+}
+
+.nav-menu li a.active {
+    font-weight: 600;
+}
+
+.donate-btn {
+    background: linear-gradient(135deg, var(--accent-lime), var(--primary-deep));
+    color: var(--white);
+    padding: 0.75rem 1.8rem;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    box-shadow: 0 4px 15px rgba(200, 106, 58, 0.3);
+    letter-spacing: 0.5px;
+}
+
+.donate-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(200, 106, 58, 0.5);
+}
+
+.donate-btn a {
+    color: var(--white);
+    display: block;
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger span {
+    width: 28px;
+    height: 3px;
+    background: var(--primary-deep);
+    border-radius: 3px;
+    transition: var(--transition-smooth);
+}
+
+.hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(8px, 8px); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(8px, -8px); }
+
+/* =============================================
+   Page Header
+   ============================================= */
+.page-header {
+    position: relative;
+    height: 100vh;
+    background: url("https://i.pinimg.com/1200x/b8/f0/03/b8f00335b0c80d84984e03034bd85d2f.jpg") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.page-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1), transparent);
+    animation: float 8s ease-in-out infinite;
+}
+
+.page-header-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    animation: fadeInUp 0.8s ease-out;
+    color: var(--white);
+}
+
+.page-header .subtitle {
+    font-size: 1.3rem;
+    opacity: 0.95;
+    max-width: 700px;
+    margin: 0 auto;
+    animation: fadeInUp 0.8s ease-out 0.2s both;
+    color: var(--white);
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-30px) scale(1.05); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =============================================
+   Section Styles
+   ============================================= */
+section {
+    padding: var(--section-padding);
+}
+
+.section-intro {
+    font-size: 1.2rem;
+    color: var(--text-medium);
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.content-wrapper-single {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* CTA Buttons */
+.cta-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--primary-cyan), var(--accent-lime));
+    color: var(--white);
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: var(--transition-smooth);
+    box-shadow: 0 6px 20px rgba(212, 165, 116, 0.4);
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-btn::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s;
+}
+
+.cta-btn:hover::before { left: 100%; }
+.cta-btn:hover { transform: translateY(-4px) scale(1.02); box-shadow: 0 8px 30px rgba(212, 165, 116, 0.6); }
+
+.cta-btn-secondary {
+    background: var(--white);
+    color: var(--primary-deep);
+}
+
+.cta-btn-secondary:hover {
+    background: var(--neutral-cream);
+    color: var(--accent-lime);
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+/* =============================================
+   Footer
+   ============================================= */
+footer {
+    background: var(--text-dark);
+    color: var(--neutral-cream);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+    position: relative;
+}
+
+footer::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-cyan), var(--accent-lime), var(--accent-teal));
+}
+
+footer p { font-size: 0.95rem; opacity: 0.9; }
+footer a { color: var(--primary-cyan); font-weight: 500; }
+footer a:hover { color: var(--accent-lime); text-decoration: underline; }
+
+/* =============================================
+   Governance Page Styles
+   ============================================= */
+
+.governance-intro {
+    padding: 5rem 2rem;
+    background: var(--white);
+    text-align: center;
+}
+
+.governance-intro h2 {
+    font-size: 2.5rem;
+    color: var(--primary-deep);
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.governance-intro p {
+    font-size: 1.15rem;
+    color: var(--text-medium);
+    line-height: 1.9;
+}
+
+/* Board Members */
+.board-members-section {
+    padding: 5rem 2rem;
+    background: var(--neutral-cream);
+    text-align: center;
+}
+
+.board-members-section h2 {
+    font-size: 2.5rem;
+    color: var(--primary-deep);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.board-grid {
+    max-width: var(--container-max);
+    margin: 3rem auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+}
+
+.board-member-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px var(--shadow-soft);
+    transition: var(--transition-smooth);
+    text-align: center;
+}
+
+.board-member-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 50px var(--shadow-medium);
+}
+
+.member-photo {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid var(--primary-cyan);
+}
+
+.member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.board-member-card h3 {
+    font-size: 1.4rem;
+    color: var(--primary-deep);
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.member-title {
+    font-size: 1rem;
+    color: var(--accent-lime);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.member-bio {
+    font-size: 0.95rem;
+    color: var(--text-medium);
+    line-height: 1.7;
+}
+
+/* Governance Structure */
+.governance-structure-section {
+    padding: 5rem 2rem;
+    background: var(--white);
+}
+
+.governance-structure-section h2 {
+    font-size: 2.5rem;
+    color: var(--primary-deep);
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.structure-diagram {
+    max-width: 900px;
+    margin: 3rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.structure-level {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.structure-level.multi {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.structure-box {
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    flex: 1;
+    max-width: 400px;
+}
+
+.board-box {
+    background: linear-gradient(135deg, var(--primary-deep), var(--accent-lime));
+    color: var(--white);
+}
+
+.executive-box {
+    background: linear-gradient(135deg, var(--primary-cyan), var(--accent-lime));
+    color: var(--white);
+}
+
+.operations-box {
+    background: var(--neutral-cream);
+    border: 2px solid var(--primary-cyan);
+}
+
+.structure-box h4 { font-size: 1.3rem; margin-bottom: 0.8rem; font-weight: 700; }
+.structure-box p { font-size: 0.95rem; opacity: 0.9; }
+.operations-box h4 { color: var(--primary-deep); }
+.operations-box p { color: var(--text-medium); }
+
+.structure-arrow {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--accent-lime);
+    margin: 1rem 0;
+}
+
+/* Governance Principles */
+.governance-principles { margin-top: 4rem; }
+
+.governance-principles h3 {
+    font-size: 2rem;
+    color: var(--primary-deep);
+    margin-bottom: 2rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.principle-item {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    background: var(--neutral-cream);
+    padding: 2rem;
+    border-radius: 15px;
+}
+
+.principle-icon {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--accent-teal), var(--primary-cyan));
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.principle-item h4 {
+    font-size: 1.2rem;
+    color: var(--primary-deep);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.principle-item p {
+    color: var(--text-medium);
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+/* Financial Accountability */
+.financial-accountability-section {
+    padding: 5rem 2rem;
+    background: var(--neutral-cream);
+}
+
+.financial-accountability-section h2 {
+    font-size: 2.5rem;
+    color: var(--primary-deep);
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.accountability-grid {
+    max-width: var(--container-max);
+    margin: 3rem auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.accountability-card {
+    background: var(--white);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px var(--shadow-soft);
+    transition: var(--transition-smooth);
+    text-align: center;
+}
+
+.accountability-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px var(--shadow-medium);
+}
+
+.accountability-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, var(--primary-cyan), var(--accent-lime));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.2rem;
+    font-size: 1.8rem;
+    color: var(--white);
+}
+
+.accountability-card h3 {
+    font-size: 1.5rem;
+    color: var(--primary-deep);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.accountability-card p {
+    color: var(--text-medium);
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+/* Financial Summary */
+.financial-summary {
+    max-width: 900px;
+    margin: 4rem auto 0;
+    background: var(--white);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px var(--shadow-soft);
+}
+
+.financial-summary h3 {
+    font-size: 1.8rem;
+    color: var(--primary-deep);
+    margin-bottom: 2rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.summary-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.summary-item {
+    text-align: center;
+    padding: 1.5rem;
+    background: var(--neutral-cream);
+    border-radius: 15px;
+}
+
+.summary-label { font-size: 0.9rem; color: var(--text-medium); margin-bottom: 0.5rem; }
+.summary-value { font-size: 1.5rem; color: var(--accent-lime); font-weight: 700; }
+
+.summary-note {
+    text-align: center;
+    color: var(--text-medium);
+    font-size: 0.95rem;
+}
+
+.summary-note a { color: var(--accent-lime); font-weight: 600; text-decoration: underline; }
+
+/* Policies Section */
+.policies-section {
+    padding: 5rem 2rem;
+    background: var(--white);
+}
+
+.policies-section h2 {
+    font-size: 2.5rem;
+    color: var(--primary-deep);
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.policies-list {
+    max-width: var(--container-max);
+    margin: 3rem auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+}
+
+.policy-card {
+    background: var(--neutral-cream);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px var(--shadow-soft);
+    transition: var(--transition-smooth);
+}
+
+.policy-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px var(--shadow-medium);
+}
+
+.policy-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary-cyan), var(--accent-lime));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.2rem;
+    font-size: 1.5rem;
+    color: var(--white);
+}
+
+.policy-card h3 {
+    font-size: 1.5rem;
+    color: var(--primary-deep);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.policy-card > p {
+    color: var(--text-medium);
+    line-height: 1.7;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.policy-card ul {
+    list-style: none;
+    margin-bottom: 1.5rem;
+}
+
+.policy-card ul li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--text-medium);
+    font-size: 0.95rem;
+}
+
+.policy-card ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--accent-teal);
+    font-weight: 700;
+}
+
+.policy-download {
+    color: var(--accent-lime);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: var(--transition-smooth);
+    display: inline-block;
+}
+
+.policy-download:hover {
+    color: var(--primary-deep);
+    transform: translateX(5px);
+}
+
+/* Compliance Section */
+.compliance-section {
+    padding: 5rem 2rem;
+    background: var(--neutral-cream);
+}
+
+.compliance-section h2 {
+    font-size: 2.5rem;
+    color: var(--primary-deep);
+    margin-bottom: 2rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.compliance-info {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.compliance-item {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px var(--shadow-soft);
+}
+
+.compliance-item h4 {
+    font-size: 1.3rem;
+    color: var(--primary-deep);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.compliance-item p {
+    color: var(--text-medium);
+    line-height: 1.7;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Governance CTA */
+.governance-cta {
+    padding: 5rem 2rem;
+    background: linear-gradient(135deg, var(--accent-teal), var(--primary-cyan));
+    text-align: center;
+    color: var(--white);
+}
+
+.governance-cta h2 { font-size: 2.5rem; margin-bottom: 1rem; font-weight: 700; }
+.governance-cta p { font-size: 1.2rem; margin-bottom: 2.5rem; opacity: 0.95; }
+
+/* =============================================
+   Responsive Design
+   ============================================= */
+@media (max-width: 968px) {
+    .navbar { padding: 1rem 2rem; }
+
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 80px;
+        flex-direction: column;
+        background: var(--white);
+        width: 100%;
+        text-align: center;
+        transition: left 0.3s ease;
+        box-shadow: 0 10px 30px var(--shadow-medium);
+        padding: 2rem 0;
+        gap: 0;
+    }
+
+    .nav-menu.active { left: 0; }
+    .nav-menu li { padding: 1rem 0; width: 100%; }
+    .hamburger { display: flex; }
+
+    .board-grid { grid-template-columns: repeat(2, 1fr); }
+    .structure-level.multi { grid-template-columns: 1fr; }
+    .principles-grid { grid-template-columns: 1fr; }
+    .accountability-grid { grid-template-columns: 1fr; }
+    .summary-stats { grid-template-columns: repeat(2, 1fr); }
+    .policies-list { grid-template-columns: 1fr; }
+    .compliance-info { grid-template-columns: 1fr; }
+
+    .governance-intro h2,
+    .board-members-section h2,
+    .governance-structure-section h2,
+    .financial-accountability-section h2,
+    .policies-section h2,
+    .compliance-section h2,
+    .governance-cta h2 { font-size: 2rem; }
+}
+
+@media (max-width: 576px) {
+    .governance-intro,
+    .board-members-section,
+    .governance-structure-section,
+    .financial-accountability-section,
+    .policies-section,
+    .compliance-section,
+    .governance-cta { padding: 3rem 1.5rem; }
+
+    .board-grid { grid-template-columns: 1fr; }
+    .board-member-card { padding: 1.5rem; }
+    .structure-box { padding: 1.5rem; }
+
+    .principle-item {
+        padding: 1.5rem;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .summary-stats { grid-template-columns: 1fr; }
+    .policy-card { padding: 2rem 1.5rem; }
+    .compliance-item { padding: 1.5rem; }
+
+    .cta-buttons { flex-direction: column; align-items: center; }
+    .cta-btn { width: 100%; max-width: 300px; }
+}
+
+/* =============================================
+   Accessibility
+   ============================================= */
+a:focus, button:focus { outline: 3px solid var(--primary-cyan); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="letlove lead logo.png" alt="LET LOVE LEAD FOUNDATION Logo" loading="lazy"></a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="get-involved.html">Get Involved</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="impact.html">Impact</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="governance.html" class="active">Governance</a></li>
+            </ul>
+            <button class="donate-btn"><a href="donate.html">Donate Now</a></button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="page-header-content">
+                <h1>Governance & Transparency</h1>
+                <p class="subtitle">Building trust through accountability, integrity, and transparent operations</p>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="governance-intro">
+            <div class="content-wrapper-single">
+                <h2>Our Commitment to Good Governance</h2>
+                <p>At Let Love Lead Foundation, we believe that transparency and accountability are fundamental to maintaining the trust of our donors, partners, and the communities we serve. We operate with the highest standards of governance, ensuring that every decision and action reflects our values of integrity and stewardship.</p>
+            </div>
+        </section>
+
+        <!-- Board Members Section -->
+        <section class="board-members-section">
+            <h2>Our Board of Directors</h2>
+            <p class="section-intro">Dedicated leaders guiding our mission with wisdom and integrity</p>
+            
+            <div class="board-grid">
+                <div class="board-member-card">
+                    <div class="member-photo">
+                        <img src="https://source.unsplash.com/featured/?professional,man,portrait" alt="Board Chairman" loading="lazy">
+                    </div>
+                    <h3>Nicholas Mbusya</h3>
+                    <p class="member-title">Board Chairman</p>
+
+                </div>
+
+                <div class="board-member-card">
+                    <div class="member-photo">
+                        <img src="https://source.unsplash.com/featured/?professional,woman,portrait" alt="Vice Chairperson" loading="lazy">
+                    </div>
+                 
+                    <p class="member-title">Treasurer</p>
+                    <p class="member-bio">Development specialist with expertise in community health and education programs. Holds a PhD in Social Development from University of Nairobi.</p>
+                </div>
+
+                
+
+                <div class="board-member-card">
+                    <div class="member-photo">
+                        <img src="https://source.unsplash.com/featured/?professional,secretary" alt="Secretary" loading="lazy">
+                    </div>
+                    <h3></h3>
+                    <p class="member-title">Secretary</p>
+                    <p class="member-bio">Legal practitioner specializing in NGO law and governance. Committed to ensuring organizational compliance and best practices.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Governance Structure -->
+        <section class="governance-structure-section">
+            <div class="content-wrapper-single">
+                <h2>Governance Structure</h2>
+                <p class="section-intro">Our organizational framework ensures effective oversight and operational excellence</p>
+                
+                <div class="structure-diagram">
+                    <div class="structure-level">
+                        <div class="structure-box board-box">
+                            <h4>Board of Directors</h4>
+                            <p>Strategic oversight, policy approval, financial accountability</p>
+                        </div>
+                    </div>
+                    <div class="structure-arrow">↓</div>
+                    <div class="structure-level">
+                        <div class="structure-box executive-box">
+                            <h4>Executive Director</h4>
+                            <p>Overall leadership, program management, stakeholder relations</p>
+                        </div>
+                    </div>
+                    <div class="structure-arrow">↓</div>
+                    <div class="structure-level multi">
+                        <div class="structure-box operations-box">
+                            <h4>Programs Team</h4>
+                            <p>Program implementation & monitoring</p>
+                        </div>
+                        <div class="structure-box operations-box">
+                            <h4>Finance & Admin</h4>
+                            <p>Financial management & operations</p>
+                        </div>
+                        <div class="structure-box operations-box">
+                            <h4>Partnerships</h4>
+                            <p>Donor relations & partnerships</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="governance-principles">
+                    <h3>Our Governance Principles</h3>
+                    <div class="principles-grid">
+                        <div class="principle-item">
+                            <div class="principle-icon">✓</div>
+                            <div>
+                                <h4>Accountability</h4>
+                                <p>Regular reporting to stakeholders and transparent decision-making processes</p>
+                            </div>
+                        </div>
+                        <div class="principle-item">
+                            <div class="principle-icon">✓</div>
+                            <div>
+                                <h4>Integrity</h4>
+                                <p>Ethical conduct and honesty in all organizational activities</p>
+                            </div>
+                        </div>
+                        <div class="principle-item">
+                            <div class="principle-icon">✓</div>
+                            <div>
+                                <h4>Transparency</h4>
+                                <p>Open communication and accessible information about our operations</p>
+                            </div>
+                        </div>
+                        <div class="principle-item">
+                            <div class="principle-icon">✓</div>
+                            <div>
+                                <h4>Participation</h4>
+                                <p>Inclusive decision-making involving staff, beneficiaries, and partners</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Financial Accountability -->
+        <section class="financial-accountability-section">
+            <div class="content-wrapper-single">
+                <h2>Financial Accountability Statement</h2>
+                <p class="section-intro">We maintain the highest standards of financial stewardship and transparency</p>
+                
+                <div class="accountability-grid">
+                    <div class="accountability-card">
+                        <div class="accountability-icon">
+                            <i class="fa-solid fa-chart-bar"></i>
+                        </div>
+                        <h3>Annual Audits</h3>
+                        <p>Our financial statements are audited annually by independent certified public accountants. Audit reports are available to donors and stakeholders upon request.</p>
+                    </div>
+
+                    <div class="accountability-card">
+                        <div class="accountability-icon">
+                            <i class="fa-solid fa-sack-dollar"></i>
+                        </div>
+                        <h3>Budget Transparency</h3>
+                        <p>We publish detailed budget allocations showing how donations are used across programs, administration, and fundraising activities.</p>
+                    </div>
+
+                    <div class="accountability-card">
+                        <div class="accountability-icon">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                        </div>
+                        <h3>Quarterly Reports</h3>
+                        <p>Board-reviewed quarterly financial reports ensure ongoing monitoring and accountability to our mission and commitments.</p>
+                    </div>
+
+                    <div class="accountability-card">
+                        <div class="accountability-icon">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <h3>Compliance</h3>
+                        <p>Full compliance with Kenya NGO regulations, tax laws, and international donor requirements for transparency and reporting.</p>
+                    </div>
+                </div>
+
+                <div class="financial-summary">
+                    <h3>Financial Summary </h3>
+                    <div class="summary-stats">
+                        <div class="summary-item">
+                            <div class="summary-label">Total Revenue</div>
+                            <div class="summary-value"></div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="summary-label">Program Expenses</div>
+                            <div class="summary-value"></div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="summary-label">Administrative</div>
+                            <div class="summary-value"></div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="summary-label">Fundraising</div>
+                            <div class="summary-value"></div>
+                        </div>
+                    </div>
+                    <p class="summary-note">View our complete <a href="impact.html">Annual Report</a> for detailed financial statements.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Policies Section -->
+        <section class="policies-section">
+            <div class="content-wrapper-single">
+                <h2>Organizational Policies</h2>
+                <p class="section-intro">Comprehensive policies ensuring safety, compliance, and ethical operations</p>
+                
+                <div class="policies-list">
+                    <div class="policy-card">
+                        <div class="policy-icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3>Child Protection Policy</h3>
+                        <p>We are committed to protecting children from all forms of abuse and exploitation. Our comprehensive child protection policy includes:</p>
+                        <ul>
+                            <li>Mandatory background checks for all staff and volunteers</li>
+                            <li>Code of conduct for interactions with minors</li>
+                            <li>Clear reporting mechanisms for concerns</li>
+                            <li>Regular training on child safeguarding</li>
+                        </ul>
+                        <a href="#" class="policy-download">Download Policy PDF →</a>
+                    </div>
+
+                    <div class="policy-card">
+                        <div class="policy-icon">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+                        <h3>Safeguarding Policy</h3>
+                        <p>Protecting all beneficiaries, staff, and volunteers from harm, including:</p>
+                        <ul>
+                            <li>Prevention of abuse and exploitation</li>
+                            <li>Safe program design and implementation</li>
+                            <li>Confidential reporting procedures</li>
+                            <li>Support mechanisms for survivors</li>
+                        </ul>
+                        <a href="#" class="policy-download">Download Policy PDF →</a>
+                    </div>
+
+                    <div class="policy-card">
+                        <div class="policy-icon">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <h3>Anti-Fraud & Corruption Policy</h3>
+                        <p>Zero tolerance for fraud, corruption, and misuse of resources:</p>
+                        <ul>
+                            <li>Clear financial controls and procedures</li>
+                            <li>Whistleblower protection mechanisms</li>
+                            <li>Regular audits and monitoring</li>
+                            <li>Disciplinary procedures for violations</li>
+                        </ul>
+                        <a href="#" class="policy-download">Download Policy PDF →</a>
+                    </div>
+
+                    <div class="policy-card">
+                        <div class="policy-icon">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <h3>Code of Conduct</h3>
+                        <p>Expected behaviors and standards for all representatives:</p>
+                        <ul>
+                            <li>Professional and ethical conduct</li>
+                            <li>Respect for beneficiaries and communities</li>
+                            <li>Confidentiality and data protection</li>
+                            <li>Conflict of interest management</li>
+                        </ul>
+                        <a href="#" class="policy-download">Download Policy PDF →</a>
+                    </div>
+
+                    <div class="policy-card">
+                        <div class="policy-icon">
+                            <i class="fa-solid fa-lock"></i>
+                        </div>
+                        <h3>Data Protection & Privacy Policy</h3>
+                        <p>Safeguarding personal information and ensuring privacy:</p>
+                        <ul>
+                            <li>Secure data collection and storage</li>
+                            <li>Limited access to sensitive information</li>
+                            <li>Consent procedures for data use</li>
+                            <li>Compliance with data protection laws</li>
+                        </ul>
+                        <a href="#" class="policy-download">Download Policy PDF →</a>
+                    </div>
+
+                    <div class="policy-card">
+                        <div class="policy-icon">
+                            <i class="fa-solid fa-earth-africa"></i>
+                        </div>
+                        <h3>Environmental Policy</h3>
+                        <p>Commitment to environmental stewardship:</p>
+                        <ul>
+                            <li>Sustainable resource management</li>
+                            <li>Waste reduction and recycling</li>
+                            <li>Environmentally responsible programs</li>
+                            <li>Climate change awareness</li>
+                        </ul>
+                        <a href="#" class="policy-download">Download Policy PDF →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compliance & Registration -->
+        <section class="compliance-section">
+            <div class="content-wrapper-single">
+                <h2>Legal Compliance & Registration</h2>
+                <div class="compliance-info">
+                    <div class="compliance-item">
+                        <h4> Registration</h4>
+                        <p><strong>Registration Number:</strong> [/XXXX/XXXX]</p>
+                        <p>Registered with the NGO Coordination Board of Kenya</p>
+                    </div>
+                    <div class="compliance-item">
+                        <h4>Tax Exemption</h4>
+                        <p><strong>KRA PIN:</strong> [PXXXXXXXXX]</p>
+                        <p>Tax-exempt status for charitable activities</p>
+                    </div>
+                    <div class="compliance-item">
+                        <h4>Governing Documents</h4>
+                        <p>Constitution and bylaws available upon request</p>
+                        <p>Last updated: [Date]</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="governance-cta">
+            <h2>Questions About Our Governance?</h2>
+            <p>We're committed to transparency. Contact us for any governance-related inquiries.</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="cta-btn">Contact Us</a>
+                <a href="impact.html" class="cta-btn cta-btn-secondary">View Annual Reports</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 LET LOVE LEAD FOUNDATION. All rights reserved. | <a href="contact.html">Contact Christian Foundation Kenya</a></p>
+    </footer>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        if (hamburger && navMenu) {
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                const isOpen = navMenu.classList.contains('active');
+                hamburger.setAttribute('aria-expanded', isOpen);
+                navMenu.setAttribute('aria-hidden', !isOpen);
+            });
+
+            navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', false);
+                    navMenu.setAttribute('aria-hidden', true);
+                });
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', false);
+                    navMenu.setAttribute('aria-hidden', true);
+                }
+            });
+        }
+    </script>
+</body>
+</html>

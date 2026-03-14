@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let Love Lead Foundation | Lifting Lives Through Love in Kenya</title>
+    <meta name="description" content="LET LOVE LEAD FOUNDATION is a faith-based charity in Kenya dedicated to community development, humanitarian aid, and Christian NGO initiatives.">
+    
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-cyan: #00B4D8;
+            --primary-deep: #0077B6;
+            --accent-lime: #A4D65E;
+            --accent-teal: #00A896;
+            --neutral-cream: #F8FFFE;
+            --text-dark: #1A3A52;
+            --text-medium: #4A6572;
+            --white: #FFFFFF;
+            --shadow-soft: rgba(0, 180, 216, 0.08);
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; color: var(--text-dark); background: var(--white); line-height: 1.7; overflow-x: hidden; }
+        a { text-decoration: none; transition: var(--transition); }
+        li { list-style: none; }
+
+        /* --- Navigation --- */
+        header { position: fixed; top: 0; width: 100%; z-index: 1000; background: var(--white); box-shadow: 0 4px 20px var(--shadow-soft); }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 0.8rem 3rem; max-width: 1400px; margin: 0 auto; }
+        .logo img { height: 55px; transition: var(--transition); }
+        .nav-menu { display: flex; gap: 1.5rem; align-items: center; }
+        .nav-menu li a { font-weight: 500; color: var(--text-medium); font-size: 0.9rem; position: relative; padding: 5px 0; }
+        .nav-menu li a:hover, .nav-menu li a.active { color: var(--primary-deep); }
+        .nav-menu li a.active::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 2px; background: var(--accent-lime); }
+
+        .donate-btn { background: linear-gradient(135deg, var(--accent-lime), var(--primary-deep)); border: none; padding: 0.7rem 1.5rem; border-radius: 50px; cursor: pointer; transition: var(--transition); }
+        .donate-btn a { color: var(--white); font-weight: 600; font-size: 0.9rem; }
+        .donate-btn:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0, 119, 182, 0.3); }
+
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 25px; height: 3px; background: var(--primary-deep); border-radius: 3px; }
+
+        /* --- Full Screen Hero Slideshow --- */
+        .hero-slider { position: relative; height: 100vh; width: 100%; overflow: hidden; background: #000; }
+        .slide { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.2s ease-in-out; }
+        .slide.active { opacity: 1; }
+        .slide img { width: 100%; height: 100%; object-fit: cover; filter: brightness(50%); }
+
+        .hero-content { position: absolute; top: 55%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: var(--white); width: 90%; max-width: 1000px; z-index: 10; }
+        .hero-content h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 700; line-height: 1.1; margin-bottom: 1.5rem; }
+        .hero-content p { font-size: clamp(1.1rem, 2vw, 1.4rem); margin-bottom: 2.5rem; opacity: 0.9; }
+
+        .hero-cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        .cta-btn { padding: 1rem 2rem; border-radius: 50px; font-weight: 600; transition: var(--transition); display: inline-block; }
+        .cta-btn:first-child { background: var(--accent-lime); color: var(--white); }
+        .cta-btn-secondary { background: var(--primary-cyan); color: var(--white); }
+        .cta-btn-tertiary { background: transparent; border: 2px solid var(--white); color: var(--white); }
+        .cta-btn:hover { transform: translateY(-5px); filter: brightness(1.1); }
+
+        .slider-nav { position: absolute; top: 50%; width: 100%; display: flex; justify-content: space-between; padding: 0 2rem; transform: translateY(-50%); z-index: 20; }
+        .slider-nav button { background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.3); width: 50px; height: 50px; border-radius: 50%; cursor: pointer; font-size: 1.2rem; transition: 0.3s; }
+        .slider-nav button:hover { background: var(--primary-cyan); border-color: var(--primary-cyan); }
+
+        /* --- Content Sections (White Background) --- */
+        section { padding: 6rem 10%; background: var(--white); text-align: center; }
+        h2 { font-size: 2.8rem; color: var(--primary-deep); margin-bottom: 1.5rem; font-weight: 700; }
+        .section-intro { font-size: 1.1rem; color: var(--text-medium); margin-bottom: 3rem; max-width: 700px; margin-inline: auto; }
+
+        /* About Preview */
+        .about-preview p { max-width: 800px; margin: 0 auto 2rem; font-size: 1.2rem; color: var(--text-medium); }
+        .read-more-link { color: var(--primary-cyan); font-weight: 700; font-size: 1.1rem; }
+
+        /* Impact Section */
+        .impact-preview { background: var(--neutral-cream); border-radius: 50px; margin: 0 5%; }
+        .counters { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+        .counter { font-size: 3.5rem; font-weight: 800; color: var(--primary-deep); display: block; }
+        .counter-item p { font-weight: 600; color: var(--text-medium); }
+        .impact-note { font-size: 0.8rem; opacity: 0.5; margin-top: 1rem; }
+
+        /* Core Areas Grid */
+        .core-areas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 3rem; }
+        .core-area-card { padding: 3rem 2rem; background: var(--white); border-radius: 20px; box-shadow: 0 10px 40px var(--shadow-soft); transition: var(--transition); border-bottom: 4px solid var(--accent-lime); }
+        .core-area-card:hover { transform: translateY(-10px); border-color: var(--primary-cyan); }
+        .area-icon { font-size: 3.5rem; color: var(--primary-cyan); margin-bottom: 1.5rem; }
+        .core-area-card h3 { color: var(--primary-deep); margin-bottom: 1rem; }
+
+        /* --- Footer (Dark Theme) --- */
+        footer { background: var(--text-dark); color: var(--white); padding: 5rem 10% 2rem; text-align: left; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 3rem; max-width: 1400px; margin: 0 auto; }
+        .footer-col h4 { color: var(--accent-lime); margin-bottom: 1.5rem; font-size: 1.2rem; }
+        .footer-links li { margin-bottom: 0.8rem; }
+        .footer-links a { color: rgba(255,255,255,0.7); font-size: 0.9rem; }
+        .footer-links a:hover { color: var(--primary-cyan); padding-left: 5px; }
+        .social-icons { display: flex; gap: 1rem; margin-top: 1.5rem; }
+        .social-icons a { width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; }
+        .social-icons a:hover { background: var(--primary-cyan); transform: scale(1.1); }
+        .footer-bottom { text-align: center; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 4rem; padding-top: 2rem; font-size: 0.8rem; opacity: 0.6; }
+
+        @media (max-width: 968px) {
+            .navbar { padding: 1rem 2rem; }
+            .nav-menu { position: fixed; left: -100%; top: 75px; flex-direction: column; background: var(--white); width: 100%; padding: 2rem; box-shadow: 0 10px 20px rgba(0,0,0,0.1); gap: 1rem; text-align: center; }
+            .nav-menu.active { left: 0; }
+            .hamburger { display: flex; }
+            section { padding: 4rem 5%; }
+        }
+        .impact-preview-v2 {
+        background: var(--white);
+        padding: 6rem 10%;
+    }
+
+    .impact-preview-v2 .content-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: center;
+        max-width: 1300px;
+        margin: 0 auto;
+    }
+
+    .impact-description {
+        text-align: left;
+    }
+
+    .impact-description h2 {
+        text-align: left;
+        margin-bottom: 1.5rem;
+    }
+
+    .impact-description p {
+        font-size: 1.1rem;
+        color: var(--text-medium);
+        margin-bottom: 2rem;
+        line-height: 1.8;
+    }
+
+    .impact-highlights-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .impact-stat-small {
+        display: flex;
+        align-items: flex-start;
+        gap: 15px;
+        font-size: 1rem;
+        color: var(--text-dark);
+    }
+
+    .impact-stat-small i {
+        color: var(--accent-lime);
+        font-size: 1.2rem;
+        margin-top: 5px;
+    }
+
+    /* Video Player Styling */
+    .impact-media {
+        position: relative;
+        width: 100%;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 20px 50px var(--shadow-medium);
+        background: #000;
+    }
+
+    .video-container {
+        position: relative;
+        padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+        height: 0;
+        overflow: hidden;
+    }
+
+    .video-container iframe,
+    .video-container img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        object-fit: cover;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 968px) {
+        .impact-preview-v2 .content-wrapper {
+            grid-template-columns: 1fr;
+            text-align: center;
+            gap: 3rem;
+        }
+
+        .impact-description {
+            text-align: center;
+        }
+
+        .impact-description h2 {
+            text-align: center;
+        }
+
+        .impact-stat-small {
+            text-align: left;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+    }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="letlove lead logo.png" alt="LET LOVE LEAD FOUNDATION Logo"></a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="get-involved.html">Get Involved</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="impact.html">Impact</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="governance.html">Governance</a></li>
+            </ul>
+            <button class="donate-btn"><a href="donate.html">Donate Now</a></button>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Slideshow -->
+        <section class="hero-slider">
+            <div class="slider-nav">
+                
+            </div>
+            
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1920&q=80" alt="Helping children in Kenya">
+                <div class="hero-content">
+                    <h1>Lifting Lives Through Love</h1>
+                    <p>Restoring dignity and rebuilding hope among vulnerable communities through compassionate and sustainable service.</p>
+                    <div class="hero-cta-buttons">
+                        <a href="donate.html" class="cta-btn">Donate Now</a>
+                        <a href="get-involved.html#partnership-form" class="cta-btn cta-btn-secondary">Partner with Us</a>
+                        <a href="get-involved.html" class="cta-btn cta-btn-tertiary">Get Involved</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=1920&q=80" alt="Community Growth">
+                <div class="hero-content">
+                    <h1>Building Sustainable Futures</h1>
+                    <p>Empowering the next generation with tools for self-reliance and community resilience.</p>
+                    <div class="hero-cta-buttons">
+                        <a href="programs.html" class="cta-btn">Our Programs</a>
+                        <a href="contact.html" class="cta-btn cta-btn-tertiary">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Snapshot Section -->
+        <section class="about-preview">
+            <h2>About Us</h2>
+            <p>Let Love Lead Foundation is a faith-based charitable organization committed to serving the poor, the elderly, and marginalized communities through humanitarian aid and sustainable empowerment programs.</p>
+            <a href="about.html" class="read-more-link">Read More About Our Story →</a>
+        </section>
+
+       <!-- Replace your existing Impact Section with this code -->
+<section class="impact-preview-v2">
+    <div class="content-wrapper">
+        <!-- Left Side: Impact Description -->
+        <div class="impact-description">
+            <h2>Our Impact</h2>
+            <p>At Let Love Lead Foundation, our impact is measured in the lives restored and the hope rekindled within Kenya's most vulnerable communities. We don't just provide temporary aid; we build sustainable pathways to self-reliance.</p>
+            
+            <div class="impact-highlights-list">
+                <div class="impact-stat-small">
+                    <i class="fas fa-check-circle"></i>
+                    <span><strong>Faith-Driven:</strong> Transforming lives through the practical application of God's love.</span>
+                </div>
+                <div class="impact-stat-small">
+                    <i class="fas fa-check-circle"></i>
+                    <span><strong>Holistic Care:</strong> Addressing physical, emotional, and spiritual needs.</span>
+                </div>
+                <div class="impact-stat-small">
+                    <i class="fas fa-check-circle"></i>
+                    <span><strong>Community-Led:</strong> Partnering with local leaders for long-term sustainability.</span>
+                </div>
+            </div>
+            
+            <a href="impact.html" class="read-more-link" style="margin-top: 2rem; display: inline-block;">View Our Detailed Impact Report →</a>
+        </div>
+
+        <!-- Right Side: Media Player -->
+        <div class="impact-media">
+            <div class="video-container">
+                <!-- Replace 'VIDEO_ID' with your actual YouTube video ID -->
+                <iframe 
+                    width="560" 
+                    height="315" 
+                    src="https://www.youtube.com/embed/P5YgzDt6Puw?si=AaDGjYgPsr-ZG1u5" title="YouTube video player" frameborder="0" 
+                    title="Let Love Lead Foundation Impact" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+                <!-- If you don't have a video yet, you can use a placeholder image: 
+                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80" alt="Impact Video Placeholder">
+                -->
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Our Core Areas Section -->
+        <section class="core-areas-section">
+            <h2>Our Core Areas</h2>
+            <p class="section-intro">Focused programs making lasting impact in communities across Kenya</p>
+            
+            <div class="core-areas-grid">
+                <div class="core-area-card">
+                    <div class="area-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3>Humanitarian Relief</h3>
+                    <p>Emergency assistance and essential support for vulnerable populations.</p>
+                </div>
+
+                <div class="core-area-card">
+                    <div class="area-icon"><i class="fas fa-person-cane"></i></div>
+                    <h3>Elderly Care</h3>
+                    <p>Dignity and compassion for our senior community members.</p>
+                </div>
+
+                <div class="core-area-card">
+                    <div class="area-icon"><i class="fas fa-user-graduate"></i></div>
+                    <h3>Youth Empowerment</h3>
+                    <p>Education and skills training for the next generation.</p>
+                </div>
+
+                <div class="core-area-card">
+                    <div class="area-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Livelihood Development</h3>
+                    <p>Sustainable income-generating activities and training.</p>
+                </div>
+            </div>
+
+            <div class="core-areas-cta">
+                <a href="programs.html" class="cta-btn cta-btn-secondary">View All Programs</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Let Love Lead Foundation</h4>
+                <p>A faith-based organization serving Kenya with integrity, love, and measurable impact.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="impact.html">Our Impact</a></li>
+                    <li><a href="governance.html">Governance</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-links">
+                    <li><i class="fas fa-envelope"></i> info@letlovelead.org</li>
+                    <li><i class="fas fa-phone"></i> +254 (0) 123 456 789</li>
+                    <li><i class="fas fa-location-dot"></i> Nairobi, Kenya</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 LET LOVE LEAD FOUNDATION. All rights reserved. | Serving Communities in Kenya</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- Mobile Menu ---
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // --- Slideshow Logic ---
+        let slideIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        function showSlides() {
+            slides.forEach(s => s.classList.remove('active'));
+            slideIndex++;
+            if (slideIndex > slides.length) slideIndex = 1;
+            slides[slideIndex-1].classList.add('active');
+            setTimeout(showSlides, 5000);
+        }
+        function changeSlide(n) {
+            slides.forEach(s => s.classList.remove('active'));
+            slideIndex += n;
+            if (slideIndex > slides.length) slideIndex = 1;
+            if (slideIndex < 1) slideIndex = slides.length;
+            slides[slideIndex-1].classList.add('active');
+        }
+        showSlides();
+
+        // --- Counter Animation ---
+        const counters = document.querySelectorAll('.counter');
+        const startCounters = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    const target = +counter.getAttribute('data-target');
+                    let count = 0;
+                    const updateCount = () => {
+                        const increment = target / 100;
+                        if (count < target) {
+                            count += increment;
+                            counter.innerText = Math.ceil(count);
+                            setTimeout(updateCount, 20);
+                        } else {
+                            counter.innerText = target + "+";
+                        }
+                    };
+                    updateCount();
+                    observer.unobserve(counter);
+                }
+            });
+        };
+        const counterObserver = new IntersectionObserver(startCounters, { threshold: 0.8 });
+        counters.forEach(c => counterObserver.observe(c));
+    </script>
+</body>
+</html>
